@@ -141,6 +141,7 @@ async def _create_tmp_directory(
   Raises:
     FileExistsError: if tmp directory already exists.
   """
+  assert False
   if await _exists(tmp_dir):
     if await _is_tmp_checkpoint(tmp_dir):
       logging.warning(
